@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.19.0](https://github.com/andrewheberle/onms-grpc-receiver/compare/v0.18.0...v0.19.0) (2026-11-30)
+
+
+### ⚠ BREAKING CHANGES
+
+* remove the unused pkg/bsm package ([#219](https://github.com/andrewheberle/onms-grpc-receiver/issues/219))
+
+### Features
+
+* remove the unused pkg/bsm package ([#219](https://github.com/andrewheberle/onms-grpc-receiver/issues/219)) ([ba8ffc3](https://github.com/andrewheberle/onms-grpc-receiver/commit/ba8ffc30343ec3165ca5d17e1ef56d55c13eded6))
+
+
+### Bug Fixes
+
+* **deps:** update cgr.dev/chainguard/static:latest docker digest to 599c3cd ([#224](https://github.com/andrewheberle/onms-grpc-receiver/issues/224)) ([e6451ce](https://github.com/andrewheberle/onms-grpc-receiver/commit/e6451ce8794bd9e2b87ceeaf2e5a406e0bbd33a2))
+* **deps:** update module github.com/prometheus/alertmanager to v0.35.1 ([#205](https://github.com/andrewheberle/onms-grpc-receiver/issues/205)) ([be84fd4](https://github.com/andrewheberle/onms-grpc-receiver/commit/be84fd451bfedfb3ff8fc7bbc8da2a14596a1262))
+
 ## [0.18.0](https://github.com/andrewheberle/onms-grpc-receiver/compare/v0.17.0...v0.18.0) (2026-11-25)
 
 
