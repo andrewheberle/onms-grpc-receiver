@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.19.1](https://github.com/andrewheberle/onms-grpc-receiver/compare/v0.19.0...v0.19.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update cgr.dev/chainguard/static:latest docker digest to 218b3cb ([#227](https://github.com/andrewheberle/onms-grpc-receiver/issues/227)) ([5d17239](https://github.com/andrewheberle/onms-grpc-receiver/commit/5d172393ea71ce186766525830a04e2b20867622))
+* **deps:** update go toolchain directive to v1.27.5 ([#230](https://github.com/andrewheberle/onms-grpc-receiver/issues/230)) ([3ecfe7f](https://github.com/andrewheberle/onms-grpc-receiver/commit/3ecfe7f079b8cf3302701865cfcfb1b46e888d63))
+
 ## [0.19.0](https://github.com/andrewheberle/onms-grpc-receiver/compare/v0.18.0...v0.19.0) (2026-11-30)
 
 
